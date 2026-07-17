@@ -1,0 +1,40 @@
+# --- Secrets / environment ---
+.env
+.env.*
+config.php
+credentials.json
+*.pem
+*.key
+
+# --- Composer / vendor ---
+vendor/
+composer.phar
+
+# --- PHPMailer (if pulled in manually instead of via Composer) ---
+# Remove this block once you switch to composer require phpmailer/phpmailer
+# PHPMailer/
+
+# --- Node (if you add any JS build tooling later) ---
+node_modules/
+npm-debug.log
+
+# --- XAMPP / local server junk ---
+*.log
+error_log
+access_log
+
+# --- OS / editor junk ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# --- Uploaded user files (documents, admission attachments etc.) ---
+uploads/
+storage/uploads/
+
+# --- Database dumps / backups ---
+*.sql
+*.sqlite
+*.bak
